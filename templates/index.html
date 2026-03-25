@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sayan Chowdhury | Portfolio</title>
+    <!-- Google Fonts for futuristic look -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Space+Grotesk:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+    <!-- 3D Background Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="logo">SC<span class="neon-text">.</span></div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- UI Overlay -->
+    <main class="ui-layer">
+
+        <!-- Hero Section -->
+        <section id="hero" class="panel transparent-panel">
+            <div class="hero-content">
+                <h1 class="glitch-text" data-text="Sayan Chowdhury">Sayan Chowdhury</h1>
+                <h2 class="subtitle">B.Tech CSE <span class="neon-text">(Information Security)</span></h2>
+                <p class="tagline">Exploring the cosmos of code and security.</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">View Transmissions</a>
+                    <a href="#contact" class="btn secondary-btn">Open Comms</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll to scan</p>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="panel glass-panel">
+            <div class="section-header">
+                <h2>Entity <span class="highlight">Origin</span></h2>
+                <div class="neon-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Greetings, Earthlings. I am an explorer of the digital realm, specializing in Information
+                        Security and Computer Science. My mission is to build robust, secure systems and navigate the
+                        ever-expanding universe of technology.</p>
+                    <p>I operate at the intersection of development and defense, ensuring that the applications I
+                        construct are as resilient as they are innovative. I believe in clean code, seamless
+                        interactions, and preventing unauthorized transmissions.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <i class="fa-solid fa-code"></i>
+                        <h3>Development</h3>
+                        <p>Crafting intelligent solutions across the stack.</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <h3>Security</h3>
+                        <p>Fortifying digital frontiers against anomalies.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <!-- Skills are rendered in 3D, but we provide HTML fallback/labels here -->
+        <section id="skills" class="panel transparent-panel">
+            <div class="section-header center">
+                <h2>Skill <span class="highlight">Core</span></h2>
+                <div class="neon-line center-line"></div>
+            </div>
+            <div class="skills-overlay">
+                <p class="instruction" id="skill-instruction">Aim scanner over data spheres in the cosmos</p>
+                <div id="skills-list" class="hidden-skills">
+                    <span class="skill-tag" data-level="90">Python</span>
+                    <span class="skill-tag" data-level="80">JavaScript</span>
+                    <span class="skill-tag" data-level="85">HTML/CSS</span>
+                    <span class="skill-tag" data-level="75">Flask</span>
+                    <span class="skill-tag" data-level="70">Cybersecurity</span>
+                    <span class="skill-tag" data-level="80">C++</span>
+                </div>
+            </div>
+            <div id="skill-tooltip" class="skill-tooltip">Skill info</div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="panel full-width">
+            <div class="section-header">
+                <h2>Mission <span class="highlight">Logs</span></h2>
+                <div class="neon-line"></div>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="project-img placeholder-img">
+                        <i class="fa-solid fa-satellite-dish"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Secure Comms Protocol</h3>
+                        <p>An encrypted chat application designed for intercept-resistant communication.</p>
+                        <div class="tech-stack">
+                            <span>Python</span> <span>Cryptography</span> <span>Sockets</span>
+                        </div>
+                        <a href="https://github.com/SayanChowdhury" target="_blank" class="github-link"><i
+                                class="fa-brands fa-github"></i> Access Archive</a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="project-img placeholder-img">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Malware Scanner Engine</h3>
+                        <p>A lightweight, signature-based local file scanner to detect system anomalies.</p>
+                        <div class="tech-stack">
+                            <span>C++</span> <span>OS API</span>
+                        </div>
+                        <a href="https://github.com/SayanChowdhury" target="_blank" class="github-link"><i
+                                class="fa-brands fa-github"></i> Access Archive</a>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card">
+                    <div class="card-glow"></div>
+                    <div class="project-img placeholder-img">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Vulnerability Dashboard</h3>
+                        <p>A dashboard tracking known CVEs utilizing real-time API aggregation.</p>
+                        <div class="tech-stack">
+                            <span>Flask</span> <span>JS</span> <span>API</span>
+                        </div>
+                        <a href="https://github.com/SayanChowdhury" target="_blank" class="github-link"><i
+                                class="fa-brands fa-github"></i> Access Archive</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="panel glass-panel">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Initiate <span class="highlight">Contact</span></h2>
+                    <p>Transmit your message across the void. I monitor all sub-space frequencies for new opportunities
+                        and alliances.</p>
+                    <div class="contact-methods">
+                        <div class="method">
+                            <i class="fa-regular fa-envelope"></i>
+                            <span>sayan.chowdhury@example.com</span>
+                        </div>
+                        <div class="method">
+                            <i class="fa-solid fa-location-crosshairs"></i>
+                            <span>Sector 7G, Earth</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-github"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Designation (Name)</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Comm Frequency (Email)</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required placeholder=" " rows="4"></textarea>
+                        <label for="message">Transmission Data</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn" id="submit-btn">
+                        <span>Transmit Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div id="form-message" class="form-message"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Sayan Chowdhury. All systems nominal.</p>
+        </footer>
+
+        <!-- AI Assistant UI -->
+        <div id="ai-chatbot-container">
+            <!-- Chat Window -->
+            <div id="chat-window" class="chat-window hidden">
+                <div class="chat-header">
+                    <div class="chat-bot-info">
+                        <i class="fa-solid fa-robot"></i>
+                        <span>SC-AI Assistant</span>
+                    </div>
+                    <button id="close-chat-btn" aria-label="Close Chat"><i class="fa-solid fa-xmark"></i></button>
+                </div>
+                <div id="chat-messages" class="chat-messages">
+                    <div class="message bot">
+                        <div class="message-content">Greetings, Earthling! I am SC-AI. How may I assist you with Sayan's portfolio today?</div>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <input type="text" id="chat-input" placeholder="Type transmission..." autocomplete="off" />
+                    <button id="send-chat-btn" aria-label="Send Transmission"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+
+            <!-- Floating Toggle Button -->
+            <button id="chat-toggle-btn" class="chat-toggle-btn" aria-label="Open AI Assistant">
+                <i class="fa-solid fa-comment-dots"></i>
+            </button>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <!-- GSAP for smooth scrolling and animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Three.js via CDN -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+
+    <!-- Main Logic -->
+    <script type="module" src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+
+</html>
